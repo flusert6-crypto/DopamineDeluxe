@@ -3067,6 +3067,7 @@
 					AppIcon_CrimsonEmber,
 					AppIcon_AzureDream,
 					AppIcon_EmeraldGlow,
+					AppIcon_Satira,
 				);
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
@@ -3110,6 +3111,7 @@
 					AppIcon_CrimsonEmber,
 					AppIcon_AzureDream,
 					AppIcon_EmeraldGlow,
+					AppIcon_Satira,
 				);
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;

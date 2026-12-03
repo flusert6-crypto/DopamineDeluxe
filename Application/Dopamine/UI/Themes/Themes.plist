@@ -72,5 +72,23 @@
 		<key>titleShadow</key>
 		<true/>
 	</dict>
+	<dict>
+		<key>key</key>
+		<string>satira</string>
+		<key>name</key>
+		<string>Satira</string>
+		<key>icon</key>
+		<string>AppIcon_Satira</string>
+		<key>image</key>
+		<string>Background_Satira</string>
+		<key>actionMenuColor</key>
+		<string>CC352126</string>
+		<key>windowColor</key>
+		<string>E5120F15</string>
+		<key>blur</key>
+		<integer>0</integer>
+		<key>titleShadow</key>
+		<true/>
+	</dict>
 </array>
 </plist>
